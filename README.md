@@ -1,3 +1,4 @@
+**已完全重构** 见https://github.com/maolbsMd/astrbot_plugin_snippet_router
 # astrbot_plugin_jev_router
 
 基于 **TypeSafe Jev** / **Google Gemini Decision 1** 的多代理意图路由插件（放行式）—— 仅覆写本轮的模型 / 人设 / 工具白名单，AstrBot 主流程、会话历史归档与记忆注入全程与原生完全一致。
